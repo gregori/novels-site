@@ -1,7 +1,7 @@
 ---
 chapterTitle: "Chapter 46: The Fall of the Charisma - Part 2"
 publishDate: 2026-12-22
-volume: 3
+volume: 4
 ---
 
 **Chapter 46: The Fall of the Charisma - Part 2**
